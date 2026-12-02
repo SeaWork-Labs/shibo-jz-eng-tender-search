@@ -1,0 +1,18 @@
+{
+  "examples_zh": [
+    "帮我搜一下最近的工程类招标公告，不限定专业方向可以吗？",
+    "我想找湖北最近一周金额一千万以上的工程类公告，能用一句话说清需求吗？",
+    "工程类的中标（成交）结果公告最近有哪些？金额大概多少？",
+    "工程类项目的合同公告能查到吗？甲方都是哪些单位？",
+    "最近的工程类答疑变更和流标废标公告有哪些？",
+    "某条工程公告的完整正文、附件和原发布网页能查到吗？"
+  ],
+  "examples_en": [
+    "Can you search recent engineering tender notices without limiting the discipline?",
+    "I need engineering notices in Hubei from the past week above 10 million yuan — can I describe it in one sentence?",
+    "Which engineering award result notices were published recently, and what are their amounts?",
+    "Can you find contract notices for engineering projects, and who are the buyers?",
+    "Are there any recent clarification, amendment, failed or cancelled notices for engineering projects?",
+    "Can I get the full text, attachments and original source page of a specific engineering notice?"
+  ]
+}
